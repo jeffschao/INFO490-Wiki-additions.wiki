@@ -2,7 +2,7 @@
 
 The home page summarizes the data set perfectly: "The Common Crawl corpus includes web crawl data collected over 8 years. Common Crawl offers the largest, most comprehensive, open repository of web crawl data on the cloud."  
 
-[This link](http://nbviewer.jupyter.org/github/rdhyee/CommonCrawlTutorials/blob/master/Experiments/IPython-notebook-docker/CommonCrawl_basics.ipynb) offers a great example on how to use the toolset INFO490 is _already_ using (iPython and Jupyter) to explore the Common Crawl dataset.  The key code from the tutorial is shown before, which actually looks through the top level bucket in the dataset:
+[This link](http://nbviewer.jupyter.org/github/rdhyee/CommonCrawlTutorials/blob/master/Experiments/IPython-notebook-docker/CommonCrawl_basics.ipynb) offers a great example on how to use the toolset INFO490 is _already_ using (iPython and Jupyter) to explore the Common Crawl dataset.  The key code from the tutorial is shown here, which actually looks through the top level bucket in the dataset:
 
 	from itertools import islice
 
