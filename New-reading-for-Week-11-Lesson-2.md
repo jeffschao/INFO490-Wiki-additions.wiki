@@ -4,10 +4,10 @@ This article discusses a "large class of big data problems where MapReduce can't
 
 One should read the article for the types of problems that can't be solved using MapReduce, but the article also importantly goes over three separate classes of solutions that can be used to approach these types of problems:
 
-     1. ```Sampling``` [Sampling](http://www.wmanalytics.io/blog/introduction-sampling-data-science) [relevant article](http://stats.stackexchange.com/questions/35971/is-sampling-relevant-in-the-time-of-big-data)
+1. [Sampling](http://www.wmanalytics.io/blog/introduction-sampling-data-science) [relevant article](http://stats.stackexchange.com/questions/35971/is-sampling-relevant-in-the-time-of-big-data)
 
-     2. [Binning](https://en.wikipedia.org/wiki/Data_binning)
+2. [Binning](https://en.wikipedia.org/wiki/Data_binning)
 
-     3. [Classical data reduction](https://en.wikipedia.org/wiki/Data_reduction)
+3. [Classical data reduction](https://en.wikipedia.org/wiki/Data_reduction)
 
 These solution classes are slightly more in depth but can be helpful to students who, in the future, may run into this type of problem.  I've also attached links for each solution type that could be more further reading.
