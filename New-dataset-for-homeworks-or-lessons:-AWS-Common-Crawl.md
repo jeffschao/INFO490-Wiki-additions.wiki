@@ -22,4 +22,12 @@ The home page summarizes the data set perfectly: "The Common Crawl corpus includ
 	        yield name
 
 
-This is a dataset that could introduce students to topics like natural language processing, or elaborate on topics we learned such as regular expressions.  According to the site, "Machine-scale analysis of Common Crawl data provides insight into politics, art, economics, health, popular culture and almost every other aspects of life."
+This dataset is interesting and different than the datasets currently explored in INFO490 in that it could introduce students to topics like natural language processing, or elaborate on topics we learned such as regular expressions.  According to the site, "Machine-scale analysis of Common Crawl data provides insight into politics, art, economics, health, popular culture and almost every other aspects of life."
+
+Some more relevant articles about these topics:
+
+1.  [Wikipedia page for Common Crawl](https://en.wikipedia.org/wiki/Common_Crawl)
+
+2.  [Natural language processing in data science](https://blog.pivotal.io/data-science-pivotal/features/text-analytics-and-natural-language-processing-in-the-era-of-big-data)
+
+3.  [Common Crawl terms of use (could be important)](http://commoncrawl.org/terms-of-use/)
