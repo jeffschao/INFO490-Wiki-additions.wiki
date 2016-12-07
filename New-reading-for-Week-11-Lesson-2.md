@@ -10,4 +10,4 @@ One should read the article for the types of problems that can't be solved using
 
 3. [Classical data reduction](https://en.wikipedia.org/wiki/Data_reduction)
 
-These solution classes are slightly more in depth but can be helpful to students who, in the future, may run into this type of problem.  I've also attached links for each solution type that could be more further reading.
+These solution classes are slightly more in depth but is relevant to the course material because it can be helpful to students who, in the future, may run into these types of problems.  Once again, it can provide a solid example to students what current techniques we learn may not always be helpful, or the correct technique to apply.  I've also attached links for each solution type that could be more further reading.
