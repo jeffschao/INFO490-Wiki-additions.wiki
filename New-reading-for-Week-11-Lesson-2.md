@@ -1,0 +1,3 @@
+[This is a link to a new optional reading for Week 11 lesson 2: What mapreduce can't do.](http://www.analyticbridge.com/profiles/blogs/what-mapreduce-can-t-do)
+
+This article discusses a "large class of big data problems where MapReduce can't be used", despite the fact that common intuition would lead you to believe it is useful.  This article is important because it allows us to see the limits of some of the tools we use, and to learn that data science problems are not always straightforward to solve or fit the algorithms we have.
