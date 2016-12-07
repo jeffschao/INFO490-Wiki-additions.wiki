@@ -1,1 +1,1 @@
-Welcome to the INFO490-Wiki-additions wiki!
+Each page is a new wiki addition, there are 3 total.
